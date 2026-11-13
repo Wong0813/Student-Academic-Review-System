@@ -1,0 +1,8 @@
+# Git ignore file for Student Academic Review System
+/database/*.sqlite
+/database/*.sqlite-journal
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
