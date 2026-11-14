@@ -132,12 +132,4 @@ require_once __DIR__ . '/../includes/header.php';
     <?php endif; ?>
 </div>
 
-<div class="info-box">
-    <h3 style="font-size: 0.95rem; margin-bottom: 0.4rem; color: var(--primary);">📌 Academic Review Guidelines:</h3>
-    <ul style="font-size: 0.85rem; color: #475569; padding-left: 1.25rem;">
-        <li>Requests can only be <strong>Updated</strong> or <strong>Deleted</strong> while status is <span class="badge badge-pending">Pending</span>.</li>
-        <li>Once an administrator reviews and sets the status to <span class="badge badge-approved">Approved</span> or <span class="badge badge-rejected">Rejected</span>, the record is locked to preserve academic audit integrity.</li>
-    </ul>
-</div>
-
 <?php require_once __DIR__ . '/../includes/footer.php'; ?>

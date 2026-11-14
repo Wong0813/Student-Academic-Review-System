@@ -174,11 +174,7 @@ require_once __DIR__ . '/../includes/header.php';
                     <span class="form-hint">These remarks will be visible directly on the student's portal.</span>
                 </div>
 
-                <div class="info-box" style="font-size: 0.8rem; color: #64748b; margin-bottom: 1.25rem;">
-                    🔒 <strong>Notice:</strong> Once set to Approved or Rejected, this record is locked and the student cannot edit or delete it.
-                </div>
-
-                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.75rem; font-size: 0.95rem;">
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.75rem; font-size: 0.95rem; margin-top: 0.5rem;">
                     Confirm & Record Decision
                 </button>
             </form>
