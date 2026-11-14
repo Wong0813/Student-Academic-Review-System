@@ -32,7 +32,7 @@ require_once __DIR__ . '/../includes/header.php';
 <div class="page-header">
     <div>
         <h1 class="page-title">Administrator Portal</h1>
-        <p class="page-subtitle">Academic Review Board Management & Decisions (Iteration 3 Final)</p>
+        <p class="page-subtitle">Academic Review Board Management & Decisions</p>
     </div>
     <div>
         <a href="review_requests.php?status=Pending" class="btn btn-primary">
@@ -122,13 +122,6 @@ require_once __DIR__ . '/../includes/header.php';
             </table>
         </div>
     <?php endif; ?>
-</div>
-
-<div class="info-box">
-    <h3 style="font-size: 0.95rem; margin-bottom: 0.4rem; color: var(--primary);">📋 Member 6 - Admin Review Workflow:</h3>
-    <p style="font-size: 0.85rem; color: #475569;">
-        As an Administrator, you can review each student's justification, decide whether to <strong>Approve</strong> or <strong>Reject</strong> the application, and provide official administrative feedback remarks. Upon submitting a decision, the status transition is permanently recorded and the student is prohibited from further editing or deleting the submission.
-    </p>
 </div>
 
 <?php require_once __DIR__ . '/../includes/footer.php'; ?>

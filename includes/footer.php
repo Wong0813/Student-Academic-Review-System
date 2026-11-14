@@ -8,7 +8,7 @@ $baseUrl = $isSubDir ? '../' : './';
     <footer class="footer">
         <p><strong>Student Academic Review System (SARS)</strong> &copy; <?php echo date('Y'); ?> UPSI - DES3083 Assignment 1</p>
         <p style="margin-top: 0.35rem; color: #94a3b8; font-size: 0.8rem;">
-            Iterative Development Model | Working Version 3.0 (Iteration 3 Final)
+            Student Academic Review Portal | Universiti Pendidikan Sultan Idris
         </p>
     </footer>
 

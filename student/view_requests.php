@@ -137,7 +137,7 @@ require_once __DIR__ . '/../includes/header.php';
     <div style="display: flex; gap: 0.5rem; align-items: flex-start;">
         <span style="font-size: 1.2rem;">ℹ️</span>
         <div>
-            <strong style="color: var(--primary);">System Business Rule (FR4 & FR3):</strong>
+            <strong style="color: var(--primary);">Review Policy & Guidelines:</strong>
             <p style="font-size: 0.85rem; color: #475569; margin-top: 0.2rem;">
                 Students are permitted to <strong>Update</strong> or <strong>Delete</strong> their own review requests exclusively while the request status remains <span class="badge badge-pending">Pending</span>. Once an administrator renders an <span class="badge badge-approved">Approved</span> or <span class="badge badge-rejected">Rejected</span> decision, changes and deletions are strictly restricted to maintain official academic audit records.
             </p>

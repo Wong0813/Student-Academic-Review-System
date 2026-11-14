@@ -139,7 +139,7 @@ require_once __DIR__ . '/../includes/header.php';
     <div>
         <div class="card" style="border-top: 4px solid var(--primary-light);">
             <div class="card-header">
-                <span>Academic Board Decision (FR5)</span>
+                <span>Academic Board Decision</span>
             </div>
 
             <?php if (!empty($errors)): ?>
@@ -175,7 +175,7 @@ require_once __DIR__ . '/../includes/header.php';
                 </div>
 
                 <div class="info-box" style="font-size: 0.8rem; color: #64748b; margin-bottom: 1.25rem;">
-                    🔒 <strong>Enforced Business Rule:</strong> Once set to Approved or Rejected, the student is automatically prevented from editing or deleting this request.
+                    🔒 <strong>Notice:</strong> Once set to Approved or Rejected, this record is locked and the student cannot edit or delete it.
                 </div>
 
                 <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 0.75rem; font-size: 0.95rem;">
