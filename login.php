@@ -82,22 +82,6 @@ require_once __DIR__ . '/includes/header.php';
                 Sign In
             </button>
         </form>
-
-        <div style="margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px dashed var(--border);">
-            <p style="font-size: 0.82rem; font-weight: 600; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase;">
-                ⚡ Quick Demo Accounts (Click to Fill):
-            </p>
-            <div style="display: flex; flex-direction: column; gap: 0.4rem;">
-                <button type="button" class="btn btn-secondary btn-sm" style="text-align: left; justify-content: space-between;" onclick="quickFill('D20231106337', 'password123')">
-                    <span><strong>Student:</strong> Wong Chun Liang (D20231106337)</span>
-                    <span class="badge badge-role">Student</span>
-                </button>
-                <button type="button" class="btn btn-secondary btn-sm" style="text-align: left; justify-content: space-between;" onclick="quickFill('admin', 'admin123')">
-                    <span><strong>Administrator:</strong> Review Board Admin</span>
-                    <span class="badge badge-role" style="background:#fef3c7; color:#92400e;">Admin</span>
-                </button>
-            </div>
-        </div>
     </div>
 </div>
 
