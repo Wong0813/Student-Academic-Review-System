@@ -1,0 +1,76 @@
+{
+  "project": {
+    "name": "Student Academic Review System",
+    "acronym": "SARS",
+    "development_version": "3.0",
+    "scm_version": "1.0.0"
+  },
+  "configuration_item": {
+    "id": "CI-026",
+    "filename": "scm_config.json",
+    "version": "1.0.0",
+    "status": "Pending Approval"
+  },
+  "repository": {
+    "platform": "GitHub",
+    "version_control": "Git",
+    "url": "https://github.com/Wong0813/Student-Academic-Review-System"
+  },
+  "configuration_libraries": {
+    "dynamic": {
+      "branch": "feature/login",
+      "purpose": "Development and experimentation"
+    },
+    "controlled": {
+      "branch": "develop",
+      "purpose": "Integration, review and quality assurance"
+    },
+    "static": {
+      "branch": "main",
+      "purpose": "Approved and frozen configurations"
+    }
+  },
+  "naming_conventions": {
+    "configuration_item": "CI-NNN",
+    "documentation": "UPPERCASE_WITH_UNDERSCORES.md",
+    "source_code": "lowercase_with_underscores.php",
+    "configuration_file": "lowercase_with_underscores.json",
+    "baseline_tag": "vMAJOR.MINOR.PATCH-type"
+  },
+  "versioning": {
+    "format": "MAJOR.MINOR.PATCH",
+    "initial_scm_version": "1.0.0",
+    "major": "Major system modifications",
+    "minor": "New features and improvements",
+    "patch": "Bug fixes and minor corrections"
+  },
+  "baselines": {
+    "requirements": {
+      "tag": "v1.0.0-req",
+      "status": "Pending Approval"
+    },
+    "design": {
+      "tag": "v1.0.0-des",
+      "status": "Pending Approval"
+    },
+    "product": {
+      "tag": "v1.0.0-prod",
+      "status": "Pending Approval"
+    }
+  },
+  "proposed_branch_protection": {
+    "branch": "main",
+    "require_pull_request": true,
+    "minimum_approvals": 1,
+    "allow_force_push": false,
+    "allow_branch_deletion": false,
+    "enforcement_status": "Pending Verification"
+  },
+  "change_control": {
+    "change_request_required": true,
+    "impact_analysis_required": true,
+    "approval_required": true,
+    "testing_required": true,
+    "documentation_update_required": true
+  }
+}
