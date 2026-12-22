@@ -1,0 +1,15 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+config/production.php
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & archives
+*.log
+*.zip

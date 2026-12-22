@@ -1,0 +1,31 @@
+# ============================================================================
+# Student Academic Review System - Apache Security Configuration
+# Note: For Nginx hosting, see the equivalent location rules in
+# docs/DEPLOYMENT_GUIDE.md (PHP files in config/ and includes/ also enforce
+# APP_RUNNING checks in PHP so direct HTTP access returns 403 on Nginx too).
+# ============================================================================
+
+# Disable directory listings
+Options -Indexes
+
+# Block access to hidden files/directories (.env, .gitignore, .git, etc.)
+<FilesMatch "^\.">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Block access to SQL, Markdown, and log files
+<FilesMatch "\.(sql|md|log|env)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
